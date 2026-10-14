@@ -14,6 +14,9 @@
     "react": "^18",
     "react-dom": "^18"
   },
+  "overrides": {
+    "glob": "14.0.6"
+  },
   "devDependencies": {
     "typescript": "^5",
     "@types/node": "^20",
