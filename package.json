@@ -24,7 +24,8 @@
     "postcss": "8.5.23",
     "serialize-javascript": "7.1.3",
     "@babel/core": "7.29.6",
-    "webpack": "5.104.1"
+    "webpack": "5.104.1",
+    "terser": "5.51.3"
   },
   "devDependencies": {
     "typescript": "^5",
