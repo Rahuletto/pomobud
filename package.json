@@ -32,7 +32,8 @@
     "@babel/runtime": "7.26.10",
     "@babel/helpers": "7.26.10",
     "source-map-js": "1.2.2",
-    "rollup": "2.80.0"
+    "rollup": "2.80.0",
+    "picomatch": "2.3.2"
   },
   "devDependencies": {
     "typescript": "^5",
