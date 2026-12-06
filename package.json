@@ -36,7 +36,8 @@
     "picomatch": "2.3.2",
     "nanoid": "3.3.18",
     "minimatch": "11.0.8",
-    "lodash": "4.18.0"
+    "lodash": "4.18.0",
+    "js-yaml": "4.3.2"
   },
   "devDependencies": {
     "typescript": "^5",
