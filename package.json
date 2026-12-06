@@ -35,7 +35,8 @@
     "rollup": "2.80.0",
     "picomatch": "2.3.2",
     "nanoid": "3.3.18",
-    "minimatch": "11.0.8"
+    "minimatch": "11.0.8",
+    "lodash": "4.18.0"
   },
   "devDependencies": {
     "typescript": "^5",
