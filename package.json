@@ -20,7 +20,8 @@
     "brace-expansion": "2.1.7",
     "braces": "3.0.3",
     "flatted": "3.4.2",
-    "glob": "14.0.6"
+    "glob": "14.0.6",
+    "postcss": "8.5.23"
   },
   "devDependencies": {
     "typescript": "^5",
