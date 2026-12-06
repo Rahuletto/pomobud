@@ -18,7 +18,8 @@
     "cross-spawn": "7.1.1",
     "@babel/plugin-transform-modules-systemjs": "7.29.4",
     "brace-expansion": "2.1.7",
-    "braces": "3.0.3"
+    "braces": "3.0.3",
+    "flatted": "3.4.2"
   },
   "devDependencies": {
     "typescript": "^5",
