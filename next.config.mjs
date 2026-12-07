@@ -1,9 +1,4 @@
 /** @type {import('next').NextConfig} */
-import pwa from "next-pwa";
-const withPWA = pwa({
-  dest: "public/serviceWorker",
-});
-
 const conf = {
   poweredByHeader: false,
   swcMinify: true,
@@ -18,4 +13,4 @@ const conf = {
   },
 };
 
-export default withPWA(conf);
+export default conf;
